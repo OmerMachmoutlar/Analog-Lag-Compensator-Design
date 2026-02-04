@@ -1,4 +1,4 @@
-# Analog Lag (Gecikme) Kompansatör Tasarımı
+# Analog Lag Kompansatör Tasarımı
 
 Bu proje, Ege Üniversitesi Elektrik-Elektronik Mühendisliği 3. sınıf kontrol sistemleri dersi kapsamında gerçekleştirilmiştir.
 
@@ -11,10 +11,10 @@ Kullanılan Teknolojiler
 * **Donanım:** Osiloskop, Multimetre, Delikli Plaket (Perf Board)
 
 Dosya İçeriği
-* `Tasarim_Kodu.m` -> Kontrolcü katsayılarını hesaplayan MATLAB kodu.
-* `Simulasyon.pdsprj` -> Proteus devre şeması.
-* `Proje_Raporu.pdf` -> Teorik hesaplamalar ve sonuçların olduğu detaylı rapor.
-* `Devre_Fotosu.jpeg` -> Kurulan devrenin fiziksel görüntüsü.
+* Kontrolcü katsayılarını hesaplayan MATLAB kodu.
+* Proteus devre şeması.
+* Teorik hesaplamalar ve sonuçların olduğu detaylı rapor.
+* Kurulan devrenin fiziksel görüntüsü.
 
 Sonuç
 Teorik hesaplamalar ile pratik ölçümler %95 oranında örtüşmüştür.
